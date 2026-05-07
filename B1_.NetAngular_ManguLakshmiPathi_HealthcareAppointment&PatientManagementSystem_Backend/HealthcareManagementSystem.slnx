@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="AppointmentServiceAPI/AppointmentServiceAPI.csproj" Id="1a455105-f9c7-4484-bbfb-11c953c59ce4" />
+  <Project Path="DoctorServiceAPI/DoctorServiceAPI.csproj" Id="ef51d1fa-1d5d-465b-8288-b0f2466dc38f" />
+  <Project Path="HealthcareAPIGateway/HealthcareAPIGateway.csproj" Id="7a0ffa89-4078-423b-9417-c484f1afbb88" />
+  <Project Path="PatientServiceAPI/PatientServiceAPI.csproj" />
+  <Project Path="UserServiceAPI/UserServiceAPI.csproj" Id="112fd32b-1a45-4ce7-93ca-0213d9b4d629" />
+</Solution>
